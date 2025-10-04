@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #b490ca 0%, #5ee7df 100%);
+  color: #333;
+  min-height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.topbar h2 {
+  margin: 0;
+  color: #fff;
+}
+
+.topbar p {
+  color: #f0f0f0;
+  font-size: 0.9rem;
+}
+
+.avatar img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.dashboard {
+  padding: 2rem;
+}
+
+.progress-card {
+  text-align: center;
+  background: white;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  margin-bottom: 2rem;
+}
+
+.circle {
+  width: 150px;
+  height: 150px;
+  border: 8px solid #5ee7df;
+  border-radius: 50%;
+  margin: 1rem auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle span {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.card h4 {
+  color: #555;
+}
+
+.card p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.quote {
+  margin-top: 2rem;
+  background: white;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 12px;
+  font-style: italic;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
