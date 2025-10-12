@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activity Tracker - Fitness Tracker</title>
+  <link rel="stylesheet" href="activity.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h2>🏃 Activity Tracker</h2>
+    <a href="dashboard.html" class="back-btn">← Back to Dashboard</a>
+  </header>
+
+  <main class="activity-container">
+    <section class="add-activity">
+      <h3>Add New Activity</h3>
+      <form id="activityForm">
+        <input type="text" id="activityName" placeholder="Activity (e.g., Running)" required />
+        <input type="number" id="duration" placeholder="Duration (mins)" required />
+        <input type="number" id="calories" placeholder="Calories Burned" required />
+        <button type="submit">Add Activity</button>
+      </form>
+    </section>
+
+    <section class="activity-list">
+      <h3>Today's Activities</h3>
+      <table id="activityTable">
+        <thead>
+          <tr>
+            <th>Activity</th>
+            <th>Duration (mins)</th>
+            <th>Calories</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Activities will appear here -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="activity.js"></script>
+</body>
+</html>
