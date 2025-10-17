@@ -12,9 +12,9 @@
       <h2>Hi Justina 👋</h2>
       <p>Here’s your activity summary for today</p>
     </div>
-    <div class="avatar">
+    <a href="profile.html" class="avatar">
       <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="User Avatar">
-    </div>
+  </a>
   </header>
 
   <main class="dashboard">
@@ -42,13 +42,49 @@
     </section>
 
     <section class="quote">
-      <p>“Small steps every day make big changes 💜”</p>
+      <p id="quoteText" class="quote">“Small steps every day make big changes 💜”</p>
     </section>
 
-    <div style="text-align:center; margin-top:2rem;">
-  <a href="activity.html" class="activity-link">Track Activities →</a>
-</div>
+    <section class="quick-access">
+  <div class="quick-buttons">
+    <button onclick="window.location.href='workout.html'" class="btn workout-btn">
+      🏋️‍♀️ Workout
+    </button>
 
+    <button onclick="window.location.href='activity.html'" class="btn activity-btn">
+      📊 Activity Tracker
+    </button>
+
+    <button onclick="window.location.href='nutrition.html'" class="btn nutrition-btn">
+      🍎 Nutrition
+    </button>
+  </div>
+</section>
+
+
+<script>
+  const quoteElement = document.getElementById('quoteText');
+
+  async function fetchQuote() {
+    try {
+      const response = await fetch("https://type.fit/api/quotes");
+      const quotes = await response.json();
+
+      // Pick a random quote
+      const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+      quoteElement.textContent = `"${randomQuote.text}"`;
+    } catch (error) {
+      console.error("Error fetching quote:", error);
+      quoteElement.textContent = "Stay motivated — keep moving forward!";
+    }
+  }
+
+  // Fetch a quote immediately when page loads
+  fetchQuote();
+
+  // Refresh quote every 5 minutes (300,000 ms)
+  setInterval(fetchQuote, 300000);
+</script>
 
 
   </main>

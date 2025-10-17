@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nutrition Tracker | FitLife</title>
+  <link rel="stylesheet" href="nutrition.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h2 class="logo">🍎<span>Nutrition</span></h2>
+    <ul class="nav-links">
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="activity.html">Activity</a></li>
+      <li><a href="workout.html">Workouts</a></li>
+      <li class="active"><a href="nutrition.html">Nutrition</a></li>
+    </ul>
+  </nav>
+
+  <section class="nutrition-section">
+    <div class="nutrition-header">
+      <h1>🍎 Nutrition Tracker</h1>
+      <p>Track the calories and nutrients in your meals instantly.</p>
+    </div>
+
+    <div class="search-area">
+      <input type="text" id="foodInput" placeholder="e.g. 1 cup rice, 2 eggs, 1 apple" />
+      <button id="searchBtn">Analyze</button>
+    </div>
+
+    <div id="loader" class="loader hidden"></div>
+
+    <div id="resultContainer" class="result-container"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 FitLife Tracker. Designed with 💚 by Justina.</p>
+  </footer>
+
+  <script src="nutrition.js"></script>
+</body>
+</html>

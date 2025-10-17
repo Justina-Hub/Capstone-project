@@ -1,0 +1,95 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f6fc;
+  margin: 0;
+  padding: 0;
+}
+
+.profile-container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.back-btn {
+  color: #333;
+  font-size: 1.3rem;
+  text-decoration: none;
+}
+
+.user-info {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid #5d4fef;
+}
+
+.stats-section {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+}
+
+.stat-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 100px;
+}
+
+.goal-section, .settings-section {
+  background: white;
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.goal-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.goal-section button {
+  background: #5d4fef;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.settings-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.settings-section li {
+  margin: 10px 0;
+}
+
+.settings-section a {
+  text-decoration: none;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.settings-section a:hover {
+  color: #5d4fef;
+}

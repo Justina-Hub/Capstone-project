@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workouts - Fitness Tracker</title>
+  <link rel="stylesheet" href="workout.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h2>🏋️‍♀️ Workouts</h2>
+    <a href="dashboard.html" class="back-btn">← Dashboard</a>
+  </header>
+
+  <main class="workout-container">
+    <section class="filter-section">
+      <label for="muscleSelect">Filter by Muscle</label>
+      <select id="muscleSelect">
+        <option value="">All</option>
+        <option value="chest">Chest</option>
+        <option value="back">Back</option>
+        <option value="legs">Legs</option>
+        <option value="arms">Arms</option>
+        <option value="shoulders">Shoulders</option>
+        <option value="core">Core</option>
+      </select>
+    </section>
+
+    <section class="exercise-list">
+      <h3>Exercises</h3>
+      <div id="exercisesContainer">
+        <!-- Exercises from API will be shown here -->
+      </div>
+    </section>
+
+    <section class="log-workout">
+      <h3>Log This Workout</h3>
+      <form id="logForm">
+        <input type="text" id="exerciseName" readonly placeholder="Select an exercise above" />
+        <input type="number" id="sets" placeholder="Sets" min="1" />
+        <input type="number" id="reps" placeholder="Reps per set" min="1" />
+        <button type="submit">Add to Activity</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="workout.js"></script>
+</body>
+</html>
